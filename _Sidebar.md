@@ -13,5 +13,5 @@
 
 
 ## 其他
-
-关注微信公众号: oldbirds
+ 
+<img src="https://github.com/swiftdo/swiftdo.github.io/blob/master/wechat.png" width="420" />
