@@ -1,6 +1,6 @@
 ## 开始
 
-* [页面预览](https://github.com/swiftdo/vapor-blog/wiki/%E9%A1%B5%E9%9D%A2%E9%A2%84%E8%A7%88)
+* [页面预览](https://github.com/swiftdo/vapor-blog/wiki/)
 
 ## 表设计
 * [权限设计](https://github.com/swiftdo/vapor-blog/wiki/%E6%9D%83%E9%99%90%E8%AE%BE%E8%AE%A1)
