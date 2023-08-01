@@ -12,7 +12,6 @@
 * [在MacOS打二进制包](https://github.com/swiftdo/vapor-blog/wiki/%E5%9C%A8-MacOS-%E6%89%93%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%8C%85)
 
 
-
-
+## 其他
 
 关注微信公众号: oldbirds
