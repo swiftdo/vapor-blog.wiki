@@ -4,6 +4,9 @@ Vapor 实战项目
 
 ![Screenshot 2023-07-29 at 12 54 41](https://github.com/swiftdo/vapor-blog/assets/12316547/c1df733b-5469-47c8-b213-b51d81130003)
 
+<img width="1397" alt="image" src="https://github.com/swiftdo/vapor-blog/assets/12316547/f1611721-ea9f-4046-ad79-1874671a34fc">
+
+
 后台：
 
 ![Screenshot 2023-07-30 at 23 51 12](https://github.com/swiftdo/vapor-blog/assets/12316547/84808f99-fa3b-4198-bbaf-96a894940e7b)
