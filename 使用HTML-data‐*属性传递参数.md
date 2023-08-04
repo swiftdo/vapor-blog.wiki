@@ -1,4 +1,4 @@
-我们可以使用`data-*`来嵌入自定义的数据，比如添加评论的时候，需要传递写参数给方法：
+我们可以使用`data-*`来嵌入自定义的数据，比如添加评论的时候，需要传递文章id：
 
 ```html
  <div class="flex flex-col mt-8">
@@ -8,9 +8,9 @@
       </div>
 </div>
 ```
-通过 `data-id="#(data.id)"`，表示将文章的id赋值了给data-id属性. 
+通过`data-id="#(data.id)"`，表示将文章的id赋值了给data-id属性. 
 
-在 `addComment` 的方法中就可以获取到这个值：
+在`addComment`的方法中可以通过下面的方式获取到这个值：
 
 ```js
 async function addComment(e) {
