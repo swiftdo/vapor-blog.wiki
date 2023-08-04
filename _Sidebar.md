@@ -10,7 +10,7 @@
 
 ## 部署
 * [在MacOS打二进制包](https://github.com/swiftdo/vapor-blog/wiki/%E5%9C%A8-MacOS-%E6%89%93%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%8C%85)
-
+* [Ubuntu 中使用数据库](https://github.com/swiftdo/vapor-blog/wiki/Ubuntu-%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%95%B0%E6%8D%AE%E5%BA%93)
 
 ## 其他
  
