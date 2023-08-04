@@ -7,6 +7,8 @@
 * [评论设计](https://github.com/swiftdo/vapor-blog/wiki/%E8%AF%84%E8%AE%BA%E8%AE%BE%E8%AE%A1)
 * [通知设计](https://github.com/swiftdo/vapor-blog/wiki/%E9%80%9A%E7%9F%A5%E8%AE%BE%E8%AE%A1)
 
+## 前端
+* [使用HTML data‐*属性传递参数](https://github.com/swiftdo/vapor-blog/wiki/%E4%BD%BF%E7%94%A8HTML-data%E2%80%90*%E5%B1%9E%E6%80%A7%E4%BC%A0%E9%80%92%E5%8F%82%E6%95%B0)
 
 ## 部署
 * [在MacOS打二进制包](https://github.com/swiftdo/vapor-blog/wiki/%E5%9C%A8-MacOS-%E6%89%93%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%8C%85)
