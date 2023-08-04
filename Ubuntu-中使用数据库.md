@@ -18,7 +18,7 @@ $ sudo -u postgres psql # 进入控制台， \q(退出) \l（查看所有数据�
 
 ```
 $ CREATE USER vapordbuser WITH PASSWORD '*****' # 创建用户数据库
-$ CREATE DATABASE blogdb OWNER vapordbuser; # 创建数据库
+$ CREATE DATABASE blogdb; # 创建数据库
 $ GRANT ALL PRIVILEGES ON DATABASE blogdb TO vapordbuser; # 将blogdb数据库的所有权限都赋予vapordbuser
 ```
 
