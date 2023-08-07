@@ -1,6 +1,6 @@
 iBlog 项目
 
-![logo-h](https://github.com/swiftdo/vapor-blog/assets/12316547/770f6783-9b86-4a1d-8363-d83257fb9a49)
+![iblog-logo](https://github.com/swiftdo/vapor-blog/assets/12316547/6fbb25f5-deee-489f-8293-344d1d3ad46f)
 
 
 网站：
