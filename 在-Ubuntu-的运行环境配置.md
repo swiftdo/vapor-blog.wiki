@@ -4,7 +4,7 @@
 * 安装数据库
 * 配置supervisor
 * 配置nginx
-* 配置运行参数
+* 配置项目运行参数
 
 步骤在官方文档中都可找到，就不在这里描述。就亮下这边的配置，供参考。
 
@@ -93,7 +93,34 @@ server {
     access_log  /www/wwwlogs/iblog.com.log;
     error_log  /www/wwwlogs/iblog.com.error.log;
 }
+```
+
+## 配置项目运行参数
+
+阅读Vapor官方文档的 [环境篇](https://docs.vapor.codes/zh/basics/environment/)，我们用到了dotenv。
+
+所以需要在 `/www/wwwroot/iblog.com` 配置`.env`文件
 
 ```
+$ touch .env
+$ vim .env
+```
+
+`.env` 文件内容如下：
+
+```
+DATABASE_HOST=localhost
+DATABASE_PORT=5432
+DATABASE_USERNAME=vapordbuser
+DATABASE_PASSWORD=blogdbpwd123
+DATABASE_NAME=blogdb
+SMTP_HOST=smtp.163.com
+SMTP_PORT=465
+SMTP_USERNAME=13576051334@163.com
+SMTP_PASSWORD=ZNZEIMJTGRWQSHOB
+```
+
+`SMTP_*` 这部分是邮箱的配置。
+
 
 
