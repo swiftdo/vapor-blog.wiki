@@ -77,10 +77,15 @@ jobs:
 
 需要配置环境变量：
 
+![image](https://github.com/swiftdo/vapor-blog/assets/12316547/25825c97-b5d9-4c3b-8218-ccf06a946456)
+
+
 * HOST ssh的ip
 * USERNAME ssh的用户名
 * PASSWORD ssh的密码
 * PORT  ssh的端口
 * TARGET_FOLD 将产物部署到服务器的目录
+
+
 
 
