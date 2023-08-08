@@ -120,7 +120,15 @@ SMTP_USERNAME=13576051334@163.com
 SMTP_PASSWORD=ZNZEIMJTGRWQSHOB
 ```
 
-`SMTP_*` 这部分是邮箱的配置。
+> `SMTP_*` 这部分是邮箱的配置。
+
+## 运行
+
+```sh
+$ supervisorctl reread
+$ supervisorctl add iblog-com
+$ supervisorctl start iblom-com
+```
 
 
 
