@@ -71,6 +71,16 @@ jobs:
           ls -all
           unzip -o output_filename.zip
           chmod +x App
-          supervisorctl stop iblog-oldbird-run
-          supervisorctl start iblog-oldbird-run
+          supervisorctl stop iblog-com
+          supervisorctl start iblog-com
 ```
+
+需要配置环境变量：
+
+* HOST ssh的ip
+* USERNAME ssh的用户名
+* PASSWORD ssh的密码
+* PORT  ssh的端口
+* TARGET_FOLD 将产物部署到服务器的目录
+
+
