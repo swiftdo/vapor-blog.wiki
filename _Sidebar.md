@@ -12,7 +12,8 @@
 
 ## 部署
 * [在MacOS打二进制包](https://github.com/swiftdo/vapor-blog/wiki/%E5%9C%A8-MacOS-%E6%89%93%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%8C%85)
-* [Ubuntu 中使用数据库](https://github.com/swiftdo/vapor-blog/wiki/Ubuntu-%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%95%B0%E6%8D%AE%E5%BA%93)
+* [Ubuntu中使用数据库](https://github.com/swiftdo/vapor-blog/wiki/Ubuntu-%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%95%B0%E6%8D%AE%E5%BA%93)
+* [Vapor在Ubuntu的运行环境配置](https://github.com/swiftdo/vapor-blog/wiki/%E5%9C%A8-Ubuntu-%E7%9A%84%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 ## 其他
  
