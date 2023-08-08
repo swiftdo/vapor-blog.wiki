@@ -61,4 +61,39 @@ stderr_logfile=/var/log/supervisor/%(program_name)-stderr.log
 ```
 项目是部署在`www/wwwroot/iblog.com/`目录下。
 
+## 配置Nginx
+
+```conf
+server {
+    server_name iblog.com;
+    #listen 443 ssl http2;
+    listen 80;
+
+    root /www/wwwroot/iblog.com/Public/;
+
+    location @proxy {
+        proxy_pass http://127.0.0.1:11802;
+        proxy_pass_header Server;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_pass_header Server;
+        proxy_connect_timeout 3s;
+        proxy_read_timeout 10s;
+    }
+    
+    location / {
+        # First attempt to serve request as file, then
+        # as directory, then fall back to displaying a 404.
+        # try_files $uri $uri/ =404;
+        try_files $uri @proxy; #这里是页面重定向、让80端口可以重定向到我们的服务器。
+        #try_files $uri $uri/ /index.php?$query_string; 
+    }
+
+    access_log  /www/wwwlogs/iblog.com.log;
+    error_log  /www/wwwlogs/iblog.com.error.log;
+}
+
+```
+
 
